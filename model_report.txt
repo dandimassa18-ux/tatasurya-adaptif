@@ -1,0 +1,62 @@
+Akurasi: 0.765
+              precision    recall  f1-score   support
+
+      Rendah       0.94      0.86      0.90       198
+      Sedang       0.67      0.64      0.66       204
+      Tinggi       0.70      0.79      0.74       198
+
+    accuracy                           0.77       600
+   macro avg       0.77      0.77      0.77       600
+weighted avg       0.77      0.77      0.77       600
+
+[[171  23   4]
+ [ 10 131  63]
+ [  0  41 157]]
+
+Aturan pohon:
+|--- benar <= 5.50
+|   |--- latihan <= 3.50
+|   |   |--- benar <= 4.50
+|   |   |   |--- latihan <= 2.50
+|   |   |   |   |--- class: Rendah
+|   |   |   |--- latihan >  2.50
+|   |   |   |   |--- class: Rendah
+|   |   |--- benar >  4.50
+|   |   |   |--- durasi <= 413.89
+|   |   |   |   |--- class: Rendah
+|   |   |   |--- durasi >  413.89
+|   |   |   |   |--- class: Rendah
+|   |--- latihan >  3.50
+|   |   |--- benar <= 4.50
+|   |   |   |--- durasi <= 398.33
+|   |   |   |   |--- class: Rendah
+|   |   |   |--- durasi >  398.33
+|   |   |   |   |--- class: Rendah
+|   |   |--- benar >  4.50
+|   |   |   |--- durasi <= 245.44
+|   |   |   |   |--- class: Rendah
+|   |   |   |--- durasi >  245.44
+|   |   |   |   |--- class: Sedang
+|--- benar >  5.50
+|   |--- benar <= 8.50
+|   |   |--- latihan <= 2.50
+|   |   |   |--- benar <= 6.50
+|   |   |   |   |--- class: Rendah
+|   |   |   |--- benar >  6.50
+|   |   |   |   |--- class: Sedang
+|   |   |--- latihan >  2.50
+|   |   |   |--- durasi <= 238.97
+|   |   |   |   |--- class: Tinggi
+|   |   |   |--- durasi >  238.97
+|   |   |   |   |--- class: Sedang
+|   |--- benar >  8.50
+|   |   |--- durasi <= 431.24
+|   |   |   |--- latihan <= 4.50
+|   |   |   |   |--- class: Tinggi
+|   |   |   |--- latihan >  4.50
+|   |   |   |   |--- class: Tinggi
+|   |   |--- durasi >  431.24
+|   |   |   |--- durasi <= 547.72
+|   |   |   |   |--- class: Tinggi
+|   |   |   |--- durasi >  547.72
+|   |   |   |   |--- class: Sedang
